@@ -1,0 +1,6 @@
+__pycache__/
+tools/state/
+tools/3d-report.csv
+*.zip
+.DS_Store
+Thumbs.db

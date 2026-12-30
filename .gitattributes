@@ -1,0 +1,5 @@
+# Keep every file byte for byte: the 3D reader recognises a book by its exact contents.
+* -text
+*.epub binary
+*.woff2 binary
+*.webp binary
